@@ -35,6 +35,4 @@ I also run **CGB Games**, an indie game studio I'm building from the ground up. 
 
 ---
 
-*Always building. Always learning.*
-
 
